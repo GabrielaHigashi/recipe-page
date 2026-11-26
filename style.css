@@ -1,0 +1,89 @@
+body{
+    background-color: #F3E5D8;
+}
+
+.hero-image{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.recipe-card{
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    display: block;
+    height: auto;
+}
+
+.time{
+    margin-top: 30px;
+    background-color: #FFF7FC;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+h1{
+    font-family: "Young Serif", serif;
+    color: #312E2C;
+    font-size: 2.25rem;
+    line-height: 1.2;
+}
+
+h2{
+    font-family: "Poppins", sans-serif;
+    color: #854632;
+    font-size: 1.5rem;
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+time h2{
+    color: #7A284E;
+    font-size: 1.5rem;
+    margin-top: 24px;
+}
+
+p{
+    font-family: "Poppins", sans-serif;
+    color: #312E2C;
+    font-weight: 400;
+}
+
+ul, ol{
+    padding-left:20;
+}
+
+li{
+    margin-bottom: 8px;
+    padding-left: 12px;
+}
+
+li::marker{
+    color: #854632;
+    font-weight: 700;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+tr{
+    border-bottom: 1px solid #E3DDD7;
+}
+
+tr:last-child{
+    border-bottom: none;
+}
+
+td{
+    padding: 12px 0;
+}
+
+td:last-child{
+    color: #854632;
+    text-align: right;
+}
