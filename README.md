@@ -2,6 +2,10 @@
 
 Página de receita responsiva desenvolvida em HTML5 e CSS3 a partir de um desafio de front-end, com foco em hierarquia tipográfica, espaçamento e leitura limpa.
 
+##Link
+Caso queira ver hospedado acesse o link abaixo:
+https://recipe-page-d11x5rlxw-gabi-b7a5.vercel.app/
+
 ## 🎨 Destaques do projeto e estilo
 
 - **Estrutura semântica:** organização em `<main class="recipe-card">`, seções agrupadas e tabela nutricional (`<table>`).
